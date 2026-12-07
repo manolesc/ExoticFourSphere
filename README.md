@@ -1,7 +1,7 @@
 This repository contains Lean code for a counterexample to the smooth four-dimensional Poincaré conjecture.
 
 We recommend starting with the [outline of the argument](./outline.pdf). The [full write-up](./exotic4sphere.pdf) 
-is also available. (We do not claim to understand it yet.) Both documents were produced using Claude.
+is also available. We do not claim to understand these documents yet; both were produced using Claude.
 
 Levent Alpöge produced the Lean code at Anthropic using an internal version of Claude. Levent shared the code 
 with us (a group of topologists), and we are posting it with his permission.
