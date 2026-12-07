@@ -3,7 +3,7 @@ This repository contains Lean code for a counterexample to the smooth four-dimen
 We recommend starting with the [outline of the argument](./outline.pdf). The [full write-up](./exotic4sphere.pdf) 
 is also available. Both documents were produced using Claude.
 
-Levent Alpoge produced the Lean code at Anthropic using an internal version of Claude. John Baldwin shared the code 
+Levent Alpöge produced the Lean code at Anthropic using an internal version of Claude. John Baldwin shared the code 
 with us (a group of topologists), and we are posting it with Levent’s permission.
 
 Like OpenAI’s monopole argument, this approach uses monopoles, but the construction of the exotic 4-sphere is different. 
