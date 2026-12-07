@@ -1,4 +1,3 @@
-# ExoticFourSphere
 This repository contains Lean code for a counterexample to the smooth four-dimensional Poincaré conjecture.
 
 We recommend starting with the [outline of the argument](./outline.pdf). The [full write-up](./exotic4sphere.pdf) is also available. Both documents were produced using Claude.
