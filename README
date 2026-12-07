@@ -8,6 +8,6 @@ using monopoles, but uses gauge group SU(2) x SU(2) x U(1) x U(1) instead of SU(
 different construction of the exotic 4-sphere. It makes no direct reference to the Yamabe invariant.
 
 We are also including two files in natural language: an outline of the argument (outline.pdf), and a 
-write-up of the full details (exotic4pshere.pdf). Both were produced using Claude. 
+write-up of the full details (exotic4sphere.pdf). Both were produced using Claude. 
 
 We hope to eventually give a more readable account. We decided to share these with the community in the meantime.
