@@ -3,4 +3,9 @@
 This repository contains Lean code produced by Levent Alpoge at Anthropic (using an internal version of Claude). 
 It was sent to us (a group of topologists) via John Baldwin, and it is posted here with Levent's permission. 
 
-The code  The "An Exotic 4-sphere".
+The code produces a disproof of the smooth 4D Poincare conjecture. This is similar in spirit to OpenAI's disproof 
+using monopoles, but uses gauge group SU(2) x SU(2) x U(1) x U(1) instead of SU(2) x SU(2) x SU(2) x SU(2), and a
+different construction of the exotic 4-sphere. It makes no direct reference to the Yamabe invariant.
+
+We are also attaching two pdf's: an outline of the argument, and a natural-language write-up of the full details. 
+Both were produced using Claude. We hope to eventually give a more readable account.
