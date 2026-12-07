@@ -8,7 +8,6 @@ with us (a group of topologists), and we are posting it with his permission.
 
 Like OpenAI’s monopole argument, this approach uses monopoles, but the construction of the exotic 4-sphere is different. 
 Also, the gauge group here is $SU(2) \times SU(2) \times U(1) \times U(1)$, while the OpenAI argument uses $SU(2)^4$. 
-The argument here makes no direct reference to the Yamabe invariant.
 
 We hope to eventually write a more accessible account. In the meantime, we are sharing the code and both documents 
 so that others can examine the argument.
