@@ -1,0 +1,115 @@
+import MonopoleEquations.BubblingCompactness.ConvergenceHypothesesRegularity
+import MonopoleEquations.BubblingCompactness.GeometricCalculusInstances
+import MonopoleEquations.BubblingCompactness.RefinedAtlasLocalLimits
+import MonopoleEquations.BubblingCompactness.LimitBundle
+import MonopoleEquations.BubblingCompactness.GlobalGaugeCompactness
+import MonopoleEquations.BubblingCompactness.FactorNormSqIntegralLimit
+import MonopoleEquations.BubblingCompactness.ConcentrationCompactnessStatements
+import MonopoleEquations.BubblingCompactness.SetIntegralUniformLimit
+import MonopoleEquations.BubblingCompactness.FieldStrengthIntegralBounds
+import MonopoleEquations.BubblingCompactness.EquationsPassToSmoothLimit
+import MonopoleEquations.ConnectionsAndCurvature.TransitionCovarianceAndDeformation
+import MonopoleEquations.BubblingCompactness.ConvergenceWithoutBubbling
+import MonopoleEquations.BubblingCompactness.GaugeLimitOffFiniteSet
+import MonopoleEquations.BubblingCompactness.EnergyMeasureFiniteAtoms
+import MonopoleEquations.BubblingCompactness.InversionPullbackConformality
+import MonopoleEquations.BubblingCompactness.AntiSelfDualExtensionAcrossInfinity
+import MonopoleEquations.BubblingCompactness.CurvatureDecayChargeQuantization
+import MonopoleEquations.BubblingCompactness.BubbleLimitIntegrals
+import MonopoleEquations.BubblingCompactness.BundleIsomorphismGluing
+import MonopoleEquations.BubblingCompactness.IsomorphismExtensionAcrossPoints
+import MonopoleEquations.BubblingCompactness.LimitBundleExistence
+import MonopoleEquations.BubblingCompactness.NearbyBundlesGaugeIsomorphic
+import MonopoleEquations.BubblingCompactness.ChartwiseLimitOffFiniteSet
+import MonopoleEquations.BubblingCompactness.PointMassDecomposition
+import MonopoleEquations.BubblingCompactness.CovariantJetBlowUpScaling
+import MonopoleEquations.BubblingCompactness.BlowUpFrameFlatLimit
+import MonopoleEquations.BubblingCompactness.TopologicalChargeEventuallyConst
+import MonopoleEquations.BubblingCompactness.BlowUpScalingStatements
+import MonopoleEquations.BubblingCompactness.AssociatedSectionJetConvergence
+import MonopoleEquations.BubblingCompactness.CoupledFieldSystem
+import MonopoleEquations.BubblingCompactness.IsolatedPointsFinite
+import MonopoleEquations.BubblingCompactness.GaugeAlongHomotopy
+import MonopoleEquations.BubblingCompactness.WeightMonotoneBoundedSections
+import MonopoleEquations.BubblingCompactness.ConnectionPerturbationJetBound
+import MonopoleEquations.BubblingCompactness.SmallBallGradientEnergyBound
+import MonopoleEquations.BubblingCompactness.GlobalConcentrationSetFinite
+
+namespace MonopoleEquations.ConvergenceHypothesisInstances
+
+theorem localLimitCoverExists : MonopoleEquations.LocalLimitCoverExists := Fact.out
+instance instFactLocalLimitCoverExists : Fact MonopoleEquations.LocalLimitCoverExists := ⟨localLimitCoverExists⟩
+
+theorem limitBundleExists : MonopoleEquations.LimitBundleExists := Fact.out
+instance instFactLimitBundleExists : Fact MonopoleEquations.LimitBundleExists := ⟨limitBundleExists⟩
+
+theorem globalGaugeLimitExists : MonopoleEquations.GlobalGaugeLimitExists := Fact.out
+instance instFactGlobalGaugeLimitExists : Fact MonopoleEquations.GlobalGaugeLimitExists := ⟨globalGaugeLimitExists⟩
+
+theorem globalConvergenceWithoutBubbling : MonopoleEquations.GlobalConvergenceWithoutBubbling := Fact.out
+instance instFactGlobalConvergenceWithoutBubbling : Fact MonopoleEquations.GlobalConvergenceWithoutBubbling := ⟨globalConvergenceWithoutBubbling⟩
+
+theorem gaugeLimitOffFiniteSet : MonopoleEquations.GaugeLimitOffFiniteSet := Fact.out
+instance instFactGaugeLimitOffFiniteSet : Fact MonopoleEquations.GaugeLimitOffFiniteSet := ⟨gaugeLimitOffFiniteSet⟩
+
+theorem energyMeasureFiniteAtoms : MonopoleEquations.EnergyMeasureFiniteAtoms := Fact.out
+instance instFactEnergyConcentrationAtoms : Fact MonopoleEquations.EnergyMeasureFiniteAtoms := ⟨energyMeasureFiniteAtoms⟩
+
+theorem negInvPullbackIsConformal : MonopoleEquations.NegInvPullbackIsConformal := Fact.out
+instance instFactConformalInversion : Fact MonopoleEquations.NegInvPullbackIsConformal := ⟨negInvPullbackIsConformal⟩
+
+theorem finiteEnergyAntiSelfDualExtends : MonopoleEquations.FiniteEnergyAntiSelfDualExtends := Fact.out
+instance instFactExtendsOverInfinity : Fact MonopoleEquations.FiniteEnergyAntiSelfDualExtends := ⟨finiteEnergyAntiSelfDualExtends⟩
+
+theorem curvatureDecayAndChargeQuantization : MonopoleEquations.CurvatureDecayAndChargeQuantization := Fact.out
+instance instFactCurvatureDecayAndChargeQuantization : Fact MonopoleEquations.CurvatureDecayAndChargeQuantization := ⟨curvatureDecayAndChargeQuantization⟩
+
+theorem bubbleLimitExists : MonopoleEquations.BubbleLimitExtendsAcrossInfinity := Fact.out
+instance instFactBubbleLimitExists : Fact MonopoleEquations.BubbleLimitExtendsAcrossInfinity := ⟨bubbleLimitExists⟩
+
+theorem isoOverProperties : MonopoleEquations.IsoOverProperties := Fact.out
+instance instFactIsomorphismOfAlgebraicData : Fact MonopoleEquations.IsoOverProperties := ⟨isoOverProperties⟩
+
+theorem isoExtendsOffFiniteSet : MonopoleEquations.IsoExtendsOffFiniteSet := Fact.out
+instance instFactIsoExtendsOffFiniteSet : Fact MonopoleEquations.IsoExtendsOffFiniteSet := ⟨isoExtendsOffFiniteSet⟩
+
+theorem existsLimitBundle : MonopoleEquations.ExistsLimitBundle := Fact.out
+instance instFactLimitBundleOfChartwiseLimit : Fact MonopoleEquations.ExistsLimitBundle := ⟨existsLimitBundle⟩
+
+theorem nearbyBundlesGaugeIsomorphic : MonopoleEquations.NearbyBundlesGaugeIsomorphic := Fact.out
+instance instFactNearbyCocyclesConjugate : Fact MonopoleEquations.NearbyBundlesGaugeIsomorphic := ⟨nearbyBundlesGaugeIsomorphic⟩
+
+theorem existsChartwiseLimitOffFinite : MonopoleEquations.ExistsChartwiseLimitOffFinite := Fact.out
+instance instFactExistsChartwiseLimitOffFinite : Fact MonopoleEquations.ExistsChartwiseLimitOffFinite := ⟨existsChartwiseLimitOffFinite⟩
+
+theorem energyLossQuantizedAtRoots : MonopoleEquations.EnergyLossQuantizedAtFinitePoints := Fact.out
+instance instFactEnergyLossQuantized : Fact MonopoleEquations.EnergyLossQuantizedAtFinitePoints := ⟨energyLossQuantizedAtRoots⟩
+
+theorem covariantJetBlowUpScaling : MonopoleEquations.CovariantJetBlowUpScaling := Fact.out
+instance instFactRescalingCovariance : Fact MonopoleEquations.CovariantJetBlowUpScaling := ⟨covariantJetBlowUpScaling⟩
+
+theorem blowUpFrameTendstoFlat : MonopoleEquations.BlowUpFrameTendstoFlat := Fact.out
+instance instFactRescaledFrame : Fact MonopoleEquations.BlowUpFrameTendstoFlat := ⟨blowUpFrameTendstoFlat⟩
+
+theorem topologicalChargeEventuallyConst : MonopoleEquations.TopologicalChargeEventuallyConst := Fact.out
+instance instFactLevelConstancy : Fact MonopoleEquations.TopologicalChargeEventuallyConst := ⟨topologicalChargeEventuallyConst⟩
+
+theorem associatedSectionJetsConverge : MonopoleEquations.AssociatedSectionJetsConverge := Fact.out
+instance instFactInverseLimit : Fact MonopoleEquations.AssociatedSectionJetsConverge := ⟨associatedSectionJetsConverge⟩
+
+theorem existsGaugeAlongHomotopy : MonopoleEquations.ExistsGaugeAlongHomotopy := Fact.out
+instance instFactGaugeHomogeneity : Fact MonopoleEquations.ExistsGaugeAlongHomotopy := ⟨existsGaugeAlongHomotopy⟩
+
+theorem hasWeightMonotoneAndBoundedSections : MonopoleEquations.HasWeightMonotoneAndBoundedSections := Fact.out
+instance instFactHasWeightMonotoneAndBoundedSections : Fact MonopoleEquations.HasWeightMonotoneAndBoundedSections := ⟨hasWeightMonotoneAndBoundedSections⟩
+
+theorem connectionPerturbationJetBound : MonopoleEquations.ConnectionPerturbationJetBound := Fact.out
+instance instFactCovariantShift : Fact MonopoleEquations.ConnectionPerturbationJetBound := ⟨connectionPerturbationJetBound⟩
+
+theorem smallBallGradientEnergyBound : MonopoleEquations.SmallBallGradientEnergyBound := Fact.out
+instance instFactPolynomialSmallness : Fact MonopoleEquations.SmallBallGradientEnergyBound := ⟨smallBallGradientEnergyBound⟩
+
+theorem globalConcentrationSetFinite : MonopoleEquations.GlobalConcentrationSetFinite := Fact.out
+instance instFactGlobalConcentration : Fact MonopoleEquations.GlobalConcentrationSetFinite := ⟨globalConcentrationSetFinite⟩
+
+end MonopoleEquations.ConvergenceHypothesisInstances

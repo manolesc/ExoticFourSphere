@@ -1,0 +1,171 @@
+import MonopoleEquations.BubblingCompactness.MeanValueInequality
+import MonopoleEquations.BubblingCompactness.SubsolutionEpsilonRegularity
+import MonopoleEquations.BubblingCompactness.FrameSumSecondDerivRules
+import MonopoleEquations.BubblingCompactness.QuadraticSubsolutionInteriorBound
+import MonopoleEquations.BubblingCompactness.GradientInteriorEstimate
+import MonopoleEquations.BubblingCompactness.RemovablePointSingularity
+import MonopoleEquations.BubblingCompactness.RemovablePointSingularitySqNorm
+import MonopoleEquations.BubblingCompactness.HoleFillingDecay
+import MonopoleEquations.BubblingCompactness.UltrafilterSmoothLimit
+import MonopoleEquations.BubblingCompactness.SmoothExtensionAcrossRay
+import MonopoleEquations.BubblingCompactness.WeightLinearityRules
+import MonopoleEquations.BubblingCompactness.WeightBilinearProductRule
+import MonopoleEquations.BubblingCompactness.CovariantDerivCommutator
+import MonopoleEquations.BubblingCompactness.TraceSecondDerivWeight
+import MonopoleEquations.BubblingCompactness.InfinitesimalActionBracket
+import MonopoleEquations.BubblingCompactness.FieldStrengthCyclicIdentity
+import MonopoleEquations.BubblingCompactness.FieldWeightEstimate
+import MonopoleEquations.BubblingCompactness.FieldStrengthSecondDerivWeight
+import MonopoleEquations.BubblingCompactness.JetNormSqSecondDerivLowerBound
+import MonopoleEquations.BubblingCompactness.UniformContDiffBoundOperations
+import MonopoleEquations.BubblingCompactness.UniformContDiffBoundComp
+import MonopoleEquations.BubblingCompactness.SmoothLocalConvergenceProperties
+import MonopoleEquations.BubblingCompactness.UniformCovariantJetBounds
+import MonopoleEquations.BubblingCompactness.RadialDerivativeEquationBounds
+import MonopoleEquations.BubblingCompactness.FieldStrengthPullbackNaturality
+import MonopoleEquations.BubblingCompactness.GaugeCovariance
+import MonopoleEquations.BubblingCompactness.ParallelTransportExistence
+import MonopoleEquations.BubblingCompactness.ContractionGaugeExistence
+import MonopoleEquations.BubblingCompactness.RadialGaugeExistence
+import MonopoleEquations.BubblingCompactness.RadialGaugeConnectionBounds
+import MonopoleEquations.BubblingCompactness.GaugeTransformDerivativeBounds
+import MonopoleEquations.BubblingCompactness.CofactorDivergenceFree
+import MonopoleEquations.BubblingCompactness.SignedAreaFormula
+import MonopoleEquations.BubblingCompactness.ZeroWeakGradientConstancy
+import MonopoleEquations.BubblingCompactness.FlatChargeCompactVariation
+import MonopoleEquations.BubblingCompactness.UnitChargeModelPotential
+import MonopoleEquations.BubblingCompactness.FlatChargeIntegrality
+import MonopoleEquations.BubblingCompactness.OscillationChainBound
+import MonopoleEquations.BubblingCompactness.FactorwiseNormalization
+import MonopoleEquations.BubblingCompactness.HalfAnnulusGauge
+import MonopoleEquations.BubblingCompactness.AnnulusGaugeCurvatureBound
+import MonopoleEquations.BubblingCompactness.AnnulusCutoffPotential
+import MonopoleEquations.BubblingCompactness.PuncturedBallChargeNearInteger
+import MonopoleEquations.BubblingCompactness.AffineRescaling
+import MonopoleEquations.BubblingCompactness.GaugeInvarianceProperties
+import MonopoleEquations.BubblingCompactness.FieldEpsilonRegularity
+import MonopoleEquations.BubblingCompactness.HigherInteriorEstimates
+import MonopoleEquations.BubblingCompactness.CutoffFrameSecondDerivativeBound
+import MonopoleEquations.BubblingCompactness.SpinorAnnulusEnergyBound
+import MonopoleEquations.BubblingCompactness.AnnulusEnergyByEnds
+import MonopoleEquations.BubblingCompactness.NeckEnergyDecay
+import MonopoleEquations.BubblingCompactness.PuncturedBallJetBoundedness
+import MonopoleEquations.BubblingCompactness.RemovableSingularity
+import MonopoleEquations.BubblingCompactness.StarShapedRadialGauge
+import MonopoleEquations.BubblingCompactness.LocalConfigurationEnergy
+import MonopoleEquations.BubblingCompactness.EquationsPassToSmoothLimit
+
+namespace MonopoleEquations.ConvergenceHypothesisInstances
+
+theorem meanValueInequality : MonopoleEquations.MeanValueInequality := Fact.out
+instance instFactMeanValueInequality : Fact MonopoleEquations.MeanValueInequality := ⟨meanValueInequality⟩
+theorem subsolutionEpsilonRegularity : MonopoleEquations.SubsolutionEpsilonRegularity := Fact.out
+instance instFactSubsolutionEpsilonRegularity : Fact MonopoleEquations.SubsolutionEpsilonRegularity := ⟨subsolutionEpsilonRegularity⟩
+theorem frameSumSecondDerivRules : MonopoleEquations.FrameSumSecondDerivRules := Fact.out
+instance instFactFrameSumSecondDerivRules : Fact MonopoleEquations.FrameSumSecondDerivRules := ⟨frameSumSecondDerivRules⟩
+theorem quadraticSubsolutionInteriorBound : MonopoleEquations.QuadraticSubsolutionInteriorBound := Fact.out
+instance instFactQuadraticSubsolutionInteriorBound : Fact MonopoleEquations.QuadraticSubsolutionInteriorBound := ⟨quadraticSubsolutionInteriorBound⟩
+theorem gradientInteriorEstimate : MonopoleEquations.GradientInteriorEstimate := Fact.out
+instance instFactGradientInteriorEstimate : Fact MonopoleEquations.GradientInteriorEstimate := ⟨gradientInteriorEstimate⟩
+theorem removablePointSingularity : MonopoleEquations.SubsolutionBoundedNearPuncture := Fact.out
+instance instFactRemovablePointSingularity : Fact MonopoleEquations.SubsolutionBoundedNearPuncture := ⟨removablePointSingularity⟩
+theorem removablePointSingularitySqNorm : MonopoleEquations.RemovablePointSingularitySqNorm := Fact.out
+instance instFactRemovablePointSingularitySqNorm : Fact MonopoleEquations.RemovablePointSingularitySqNorm := ⟨removablePointSingularitySqNorm⟩
+theorem holeFillingDecay : MonopoleEquations.MonotoneHoleFillingDecay := Fact.out
+instance instFactHoleFillingDecay : Fact MonopoleEquations.MonotoneHoleFillingDecay := ⟨holeFillingDecay⟩
+theorem smoothLocalCompactness : MonopoleEquations.SmoothLocalCompactness := Fact.out
+instance instFactSmoothLocalCompactness : Fact MonopoleEquations.SmoothLocalCompactness := ⟨smoothLocalCompactness⟩
+theorem smoothExtensionAcrossRay : MonopoleEquations.SmoothExtensionAcrossRay := Fact.out
+instance instFactSmoothExtensionAcrossRay : Fact MonopoleEquations.SmoothExtensionAcrossRay := ⟨smoothExtensionAcrossRay⟩
+theorem covariantDerivCommutatorIdentities : MonopoleEquations.CovariantDerivCommutatorIdentities := Fact.out
+instance instFactCovariantDerivCommutatorIdentities : Fact MonopoleEquations.CovariantDerivCommutatorIdentities := ⟨covariantDerivCommutatorIdentities⟩
+theorem hasWeightLinearityRules : MonopoleEquations.HasWeightLinearityRules := Fact.out
+instance instFactHasWeightLinearityRules : Fact MonopoleEquations.HasWeightLinearityRules := ⟨hasWeightLinearityRules⟩
+theorem hasWeightBilinearRule : MonopoleEquations.HasWeightBilinearRule := Fact.out
+instance instFactHasWeightBilinearRule : Fact MonopoleEquations.HasWeightBilinearRule := ⟨hasWeightBilinearRule⟩
+theorem hasWeightTraceSecondDerivRule : MonopoleEquations.HasWeightTraceSecondDerivRule := Fact.out
+instance instFactHasWeightTraceSecondDerivRule : Fact MonopoleEquations.HasWeightTraceSecondDerivRule := ⟨hasWeightTraceSecondDerivRule⟩
+theorem representationBracketIdentities : MonopoleEquations.RepresentationBracketIdentities := Fact.out
+instance instFactRepresentationBracketIdentities : Fact MonopoleEquations.RepresentationBracketIdentities := ⟨representationBracketIdentities⟩
+theorem fieldStrengthCyclicIdentity : MonopoleEquations.FieldStrengthCyclicIdentity := Fact.out
+instance instFactFieldStrengthCyclicIdentity : Fact MonopoleEquations.FieldStrengthCyclicIdentity := ⟨fieldStrengthCyclicIdentity⟩
+theorem basicFieldWeights : MonopoleEquations.BasicFieldWeights := Fact.out
+instance instFactBasicFieldWeights : Fact MonopoleEquations.BasicFieldWeights := ⟨basicFieldWeights⟩
+theorem secondCovariantDerivFieldStrengthWeight : MonopoleEquations.SecondCovariantDerivFieldStrengthWeight := Fact.out
+instance instFactSecondCovariantDerivFieldStrengthWeight : Fact MonopoleEquations.SecondCovariantDerivFieldStrengthWeight := ⟨secondCovariantDerivFieldStrengthWeight⟩
+theorem jetNormSqSecondDerivLowerBound : MonopoleEquations.JetNormSqSecondDerivLowerBound := Fact.out
+instance instFactJetNormSqSecondDerivLowerBound : Fact MonopoleEquations.JetNormSqSecondDerivLowerBound := ⟨jetNormSqSecondDerivLowerBound⟩
+theorem uniformContDiffBoundClosure : MonopoleEquations.UniformContDiffBoundClosure := Fact.out
+instance instFactUniformContDiffBoundClosure : Fact MonopoleEquations.UniformContDiffBoundClosure := ⟨uniformContDiffBoundClosure⟩
+theorem uniformContDiffBoundComp : MonopoleEquations.UniformContDiffBoundComp := Fact.out
+instance instFactUniformContDiffBoundComp : Fact MonopoleEquations.UniformContDiffBoundComp := ⟨uniformContDiffBoundComp⟩
+theorem tendstoSmoothLocallyProperties : MonopoleEquations.TendstoSmoothLocallyProperties := Fact.out
+instance instFactTendstoSmoothLocallyProperties : Fact MonopoleEquations.TendstoSmoothLocallyProperties := ⟨tendstoSmoothLocallyProperties⟩
+theorem covariantCoordinateBounds : MonopoleEquations.CovariantCoordinateBounds := Fact.out
+instance instFactCovariantCoordinateBounds : Fact MonopoleEquations.CovariantCoordinateBounds := ⟨covariantCoordinateBounds⟩
+theorem radialDerivEquationBound : MonopoleEquations.RadialDerivEquationBound := Fact.out
+instance instFactRadialDerivEquationBound : Fact MonopoleEquations.RadialDerivEquationBound := ⟨radialDerivEquationBound⟩
+theorem fieldStrengthPullbackNaturality : MonopoleEquations.FieldStrengthPullbackNaturality := Fact.out
+instance instFactFieldStrengthPullbackNaturality : Fact MonopoleEquations.FieldStrengthPullbackNaturality := ⟨fieldStrengthPullbackNaturality⟩
+theorem gaugeCovariance : MonopoleEquations.CurvatureGaugeCovariant := Fact.out
+instance instFactGaugeCovariance : Fact MonopoleEquations.CurvatureGaugeCovariant := ⟨gaugeCovariance⟩
+theorem parallelTransportExists : MonopoleEquations.ParallelTransportExists := Fact.out
+instance instFactParallelTransportExists : Fact MonopoleEquations.ParallelTransportExists := ⟨parallelTransportExists⟩
+theorem contractionGaugeExists : MonopoleEquations.ContractionGaugeExists := Fact.out
+instance instFactContractionGaugeExists : Fact MonopoleEquations.ContractionGaugeExists := ⟨contractionGaugeExists⟩
+theorem radialGaugeExists : MonopoleEquations.RadialGaugeExists := Fact.out
+instance instFactRadialGaugeExists : Fact MonopoleEquations.RadialGaugeExists := ⟨radialGaugeExists⟩
+theorem radialGaugeBound : MonopoleEquations.RadialGaugeBound := Fact.out
+instance instFactRadialGaugeBound : Fact MonopoleEquations.RadialGaugeBound := ⟨radialGaugeBound⟩
+theorem gaugeTransformBoundIff : MonopoleEquations.GaugeTransformBoundIff := Fact.out
+instance instFactGaugeTransformBoundIff : Fact MonopoleEquations.GaugeTransformBoundIff := ⟨gaugeTransformBoundIff⟩
+theorem integralFDerivCompMulDetEqZero : MonopoleEquations.IntegralFDerivCompMulDetEqZero := Fact.out
+instance instFactIntegralFDerivCompMulDetEqZero : Fact MonopoleEquations.IntegralFDerivCompMulDetEqZero := ⟨integralFDerivCompMulDetEqZero⟩
+theorem signedAreaFormula : MonopoleEquations.SignedAreaFormula := Fact.out
+instance instFactSignedAreaFormula : Fact MonopoleEquations.SignedAreaFormula := ⟨signedAreaFormula⟩
+theorem degreeIsInteger : MonopoleEquations.DegreeIsInteger := Fact.out
+instance instFactDegreeIsInteger : Fact MonopoleEquations.DegreeIsInteger := ⟨degreeIsInteger⟩
+theorem flatChargeInvariantUnderCompactVariation : MonopoleEquations.FlatChargeInvariantUnderCompactVariation := Fact.out
+instance instFactFlatChargeInvariantUnderCompactVariation : Fact MonopoleEquations.FlatChargeInvariantUnderCompactVariation := ⟨flatChargeInvariantUnderCompactVariation⟩
+theorem existsUnitChargeModelPotential : MonopoleEquations.ExistsUnitChargeModelPotential := Fact.out
+instance instFactExistsUnitChargeModelPotential : Fact MonopoleEquations.ExistsUnitChargeModelPotential := ⟨existsUnitChargeModelPotential⟩
+theorem flatChargeIntegrality : MonopoleEquations.FlatChargeIntegrality := Fact.out
+instance instFactFlatChargeIntegrality : Fact MonopoleEquations.FlatChargeIntegrality := ⟨flatChargeIntegrality⟩
+theorem oscillationLeDerivBound : MonopoleEquations.OscillationLeDerivBound := Fact.out
+instance instFactOscillationLeDerivBound : Fact MonopoleEquations.OscillationLeDerivBound := ⟨oscillationLeDerivBound⟩
+theorem factorwiseNormalizeIsSmoothRetraction : MonopoleEquations.FactorwiseNormalizeIsSmoothRetraction := Fact.out
+instance instFactFactorwiseNormalizeIsSmoothRetraction : Fact MonopoleEquations.FactorwiseNormalizeIsSmoothRetraction := ⟨factorwiseNormalizeIsSmoothRetraction⟩
+theorem halfAnnulusGaugeExists : MonopoleEquations.HalfAnnulusGaugeExists := Fact.out
+instance instFactHalfAnnulusGaugeExists : Fact MonopoleEquations.HalfAnnulusGaugeExists := ⟨halfAnnulusGaugeExists⟩
+theorem annulusGaugeBoundedByCurvature : MonopoleEquations.AnnulusGaugeBoundedByCurvature := Fact.out
+instance instFactAnnulusGaugeBoundedByCurvature : Fact MonopoleEquations.AnnulusGaugeBoundedByCurvature := ⟨annulusGaugeBoundedByCurvature⟩
+theorem annulusCutoffToPureGauge : MonopoleEquations.AnnulusCutoffToPureGauge := Fact.out
+instance instFactAnnulusCutoffToPureGauge : Fact MonopoleEquations.AnnulusCutoffToPureGauge := ⟨annulusCutoffToPureGauge⟩
+theorem puncturedBallCharacteristicIntegralNearInteger : MonopoleEquations.PuncturedBallCharacteristicIntegralNearInteger := Fact.out
+instance instFactPuncturedBallCharacteristicIntegralNearInteger : Fact MonopoleEquations.PuncturedBallCharacteristicIntegralNearInteger := ⟨puncturedBallCharacteristicIntegralNearInteger⟩
+theorem rescalingProperties : MonopoleEquations.RescalingProperties := Fact.out
+instance instFactRescalingProperties : Fact MonopoleEquations.RescalingProperties := ⟨rescalingProperties⟩
+theorem gaugeInvarianceProperties : MonopoleEquations.GaugeInvarianceProperties := Fact.out
+instance instFactGaugeInvarianceProperties : Fact MonopoleEquations.GaugeInvarianceProperties := ⟨gaugeInvarianceProperties⟩
+theorem fieldEpsilonRegularity : MonopoleEquations.FieldEpsilonRegularity := Fact.out
+instance instFactFieldEpsilonRegularity : Fact MonopoleEquations.FieldEpsilonRegularity := ⟨fieldEpsilonRegularity⟩
+theorem higherInteriorEstimates : MonopoleEquations.HigherInteriorEstimates := Fact.out
+instance instFactHigherInteriorEstimates : Fact MonopoleEquations.HigherInteriorEstimates := ⟨higherInteriorEstimates⟩
+theorem integralCutoffFrameSecondDerivBound : MonopoleEquations.IntegralCutoffFrameSecondDerivBound := Fact.out
+instance instFactIntegralCutoffFrameSecondDerivBound : Fact MonopoleEquations.IntegralCutoffFrameSecondDerivBound := ⟨integralCutoffFrameSecondDerivBound⟩
+theorem spinorAnnulusEnergyBound : MonopoleEquations.SpinorAnnulusEnergyBound := Fact.out
+instance instFactSpinorAnnulusEnergyBound : Fact MonopoleEquations.SpinorAnnulusEnergyBound := ⟨spinorAnnulusEnergyBound⟩
+theorem annulusEnergyBoundByEnds : MonopoleEquations.AnnulusJetEnergyBoundByEnds := Fact.out
+instance instFactAnnulusEnergyBoundByEnds : Fact MonopoleEquations.AnnulusJetEnergyBoundByEnds := ⟨annulusEnergyBoundByEnds⟩
+theorem neckJetPowerDecay : MonopoleEquations.NeckJetPowerDecay := Fact.out
+instance instFactNeckJetPowerDecay : Fact MonopoleEquations.NeckJetPowerDecay := ⟨neckJetPowerDecay⟩
+theorem puncturedJetBounded : MonopoleEquations.PuncturedJetBounded := Fact.out
+instance instFactPuncturedJetBounded : Fact MonopoleEquations.PuncturedJetBounded := ⟨puncturedJetBounded⟩
+theorem starShapedRadialGauge : MonopoleEquations.StarShapedRadialGauge := Fact.out
+instance instFactStarShapedRadialGauge : Fact MonopoleEquations.StarShapedRadialGauge := ⟨starShapedRadialGauge⟩
+theorem removableSingularity : MonopoleEquations.RemovablePointSingularity := Fact.out
+instance instFactRemovableSingularity : Fact MonopoleEquations.RemovablePointSingularity := ⟨removableSingularity⟩
+theorem equationsPassToSmoothLimit : MonopoleEquations.EquationsPassToSmoothLimit := Fact.out
+instance instFactEquationsPassToSmoothLimit : Fact MonopoleEquations.EquationsPassToSmoothLimit := ⟨equationsPassToSmoothLimit⟩
+
+end MonopoleEquations.ConvergenceHypothesisInstances

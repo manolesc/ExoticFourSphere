@@ -1,0 +1,41 @@
+import FourManifoldQuotient.EtaleQuotientGluing.LocalDiffeomorphCriterion
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubeLocation
+import FourManifoldQuotient.TubeShearCutoffs.CutoffShearAndTubeProperties
+import FourManifoldQuotient.TubeShearCutoffs.HorizontalTubeCorners
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubeCorners
+import FourManifoldQuotient.TubeShearCutoffs.VerticalHorizontalTubeCorners
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubeCornerFirstCoordinate
+import FourManifoldQuotient.TubeShearCutoffs.FaceListRetractionRecursion
+import FourManifoldQuotient.TubeShearCutoffs.VerticalShearEstimates
+import FourManifoldQuotient.TubeShearCutoffs.BasicCutoffProperties
+import FourManifoldQuotient.TubeShearCutoffs.GenericLocusSymmetries
+import FourManifoldQuotient.TubeShearCutoffs.ContractiveShearInverse
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubeChart
+import FourManifoldQuotient.TubeShearCutoffs.HorizontalTubeCoordinates
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubeImageClosed
+import FourManifoldQuotient.TubeShearCutoffs.VerticalTubesCoverZeroEnd
+import FourManifoldQuotient.TubeShearCutoffs.LocalInverseOfLocalDiffeomorph
+import FourManifoldQuotient.EtaleQuotientGluing.GluingPieces
+
+namespace FourManifoldQuotient.VerticalTubeProperties
+
+theorem basicCutoffProperties : BasicCutoffProperties := Fact.out
+instance instFactBasicCutoffProperties : Fact BasicCutoffProperties := ⟨basicCutoffProperties⟩
+theorem genericLocusSymmetries : GenericLocusSymmetries := Fact.out
+instance instFactGenericLocusSymmetries : Fact GenericLocusSymmetries := ⟨genericLocusSymmetries⟩
+theorem contractiveShearHasSmoothInverse : ContractiveShearHasSmoothInverse := Fact.out
+instance instFactContractiveShearHasSmoothInverse : Fact ContractiveShearHasSmoothInverse := ⟨contractiveShearHasSmoothInverse⟩
+theorem verticalShearEstimates : VerticalShearEstimates := Fact.out
+instance instFactVerticalShearEstimates : Fact VerticalShearEstimates := ⟨verticalShearEstimates⟩
+theorem verticalTubeLocation : VerticalTubeLocation := Fact.out
+instance instFactVerticalTubeLocation : Fact VerticalTubeLocation := ⟨verticalTubeLocation⟩
+theorem verticalTubeInjectiveLocalDiffeomorph : VerticalTubeInjectiveLocalDiffeomorph := Fact.out
+instance instFactVerticalTubeInjectiveLocalDiffeomorph : Fact VerticalTubeInjectiveLocalDiffeomorph := ⟨verticalTubeInjectiveLocalDiffeomorph⟩
+theorem verticalTubeCorners : EventuallyVerticalTubeCorners := Fact.out
+instance instFactVerticalTubeCorners : Fact EventuallyVerticalTubeCorners := ⟨verticalTubeCorners⟩
+theorem verticalTubeImageClosed : EventuallyVerticalTubeImageClosed := Fact.out
+instance instFactVerticalTubeImageClosed : Fact EventuallyVerticalTubeImageClosed := ⟨verticalTubeImageClosed⟩
+theorem verticalTubesCoverZeroEnd : VerticalTubesCoverZeroEnd := Fact.out
+instance instFactVerticalTubesCoverZeroEnd : Fact VerticalTubesCoverZeroEnd := ⟨verticalTubesCoverZeroEnd⟩
+
+end FourManifoldQuotient.VerticalTubeProperties

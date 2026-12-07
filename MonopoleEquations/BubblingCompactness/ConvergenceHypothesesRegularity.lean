@@ -1,0 +1,142 @@
+import MonopoleEquations.BubblingCompactness.ConvergenceHypothesesLocalAnalysis
+import MonopoleEquations.ConnectionsAndCurvature.TopologicalChargeDensityPfaffian
+import MonopoleEquations.BubblingCompactness.GaugeInvariantConvergence
+import MonopoleEquations.BubblingCompactness.StarConvexGaugeLimit
+import MonopoleEquations.BubblingCompactness.GaugeTransformLimit
+import MonopoleEquations.BubblingCompactness.GaugeLimitPatching
+import MonopoleEquations.BubblingCompactness.GaugeTransformExtensionAcrossRay
+import MonopoleEquations.BubblingCompactness.PuncturedBallLimitAtCenter
+import MonopoleEquations.BubblingCompactness.PuncturedBallLimitTranslation
+import MonopoleEquations.BubblingCompactness.DisjointAnnuliCounting
+import MonopoleEquations.BubblingCompactness.AssociatedSectionConvergence
+import MonopoleEquations.BubblingCompactness.LimitMeasureSingleAtom
+import MonopoleEquations.BubblingCompactness.EnergyLossQuantization
+import MonopoleEquations.BubblingCompactness.LocalConfigurationJetInequalities
+import MonopoleEquations.BubblingCompactness.WeightedSectionJetInequalities
+import MonopoleEquations.BubblingCompactness.SmallEnergyRegularity
+import MonopoleEquations.BubblingCompactness.HigherJetRegularity
+import MonopoleEquations.BubblingCompactness.PuncturedBallDensityBounds
+import MonopoleEquations.BubblingCompactness.JetDensityInequalityLimit
+import MonopoleEquations.BubblingCompactness.AnnulusJetDecay
+import MonopoleEquations.BubblingCompactness.AnnulusEnergyBoundByEnds
+import MonopoleEquations.BubblingCompactness.BoundedSectionEnergyEstimate
+import MonopoleEquations.BubblingCompactness.AnnulusBarrierBound
+import MonopoleEquations.BubblingCompactness.AnticommutingSymbolRefinedBound
+import MonopoleEquations.BubblingCompactness.AnnulusDecayEstimate
+import MonopoleEquations.BubblingCompactness.ConcentrationSetLocallyFinite
+import MonopoleEquations.BubblingCompactness.JetBoundNearIsolatedPoint
+import MonopoleEquations.BubblingCompactness.JetNormSqLimitExistence
+import MonopoleEquations.BubblingCompactness.IsolatedPointsFinite
+import MonopoleEquations.BubblingCompactness.ShrinkingBallJetBound
+import MonopoleEquations.BubblingCompactness.CovariantJetChainRule
+import MonopoleEquations.BubblingCompactness.ZeroSpinorCurvatureWeight
+import MonopoleEquations.BubblingCompactness.FirstOrderOperatorSquareFormula
+import MonopoleEquations.BubblingCompactness.ShadowRayGeometry
+import MonopoleEquations.BubblingCompactness.SmoothExtensionAcrossRays
+import MonopoleEquations.BubblingCompactness.ConcentrationEnergyLowerBound
+
+namespace MonopoleEquations.ConvergenceHypothesisInstances
+
+theorem gaugeInvariantsConverge : MonopoleEquations.GaugeInvariantsConverge := Fact.out
+instance instFactGaugeConvergenceInverse : Fact MonopoleEquations.GaugeInvariantsConverge := ⟨gaugeInvariantsConverge⟩
+
+theorem starConvexGaugeLimitExists : MonopoleEquations.StarConvexGaugeLimitExists := Fact.out
+instance instFactStarDomainLimit : Fact MonopoleEquations.StarConvexGaugeLimitExists := ⟨starConvexGaugeLimitExists⟩
+
+theorem gaugeLimitsDifferByTransform : MonopoleEquations.GaugeLimitsDifferByTransform := Fact.out
+instance instFactTransitionLimit : Fact MonopoleEquations.GaugeLimitsDifferByTransform := ⟨gaugeLimitsDifferByTransform⟩
+
+theorem gaugeLimitPatching : MonopoleEquations.GaugeLimitPatching := Fact.out
+instance instFactGaugeLimitPatching : Fact MonopoleEquations.GaugeLimitPatching := ⟨gaugeLimitPatching⟩
+
+theorem gaugeTransformExtendsAcrossRay : MonopoleEquations.GaugeTransformExtendsAcrossRay := Fact.out
+instance instFactGaugeTransformExtendsAcrossRay : Fact MonopoleEquations.GaugeTransformExtendsAcrossRay := ⟨gaugeTransformExtendsAcrossRay⟩
+
+theorem puncturedBallLimitAtZero : MonopoleEquations.PuncturedBallLimitAtZero := Fact.out
+instance instFactPuncturedBallLimitAtZero : Fact MonopoleEquations.PuncturedBallLimitAtZero := ⟨puncturedBallLimitAtZero⟩
+
+theorem puncturedBallLimitEverywhere : MonopoleEquations.PuncturedBallLimitEverywhere := Fact.out
+instance instFactPuncturedBallLimitEverywhere : Fact MonopoleEquations.PuncturedBallLimitEverywhere := ⟨puncturedBallLimitEverywhere⟩
+
+theorem annulusIntegralSmall : MonopoleEquations.AnnulusIntegralSmall := Fact.out
+instance instFactAnnulusIntegralSmall : Fact MonopoleEquations.AnnulusIntegralSmall := ⟨annulusIntegralSmall⟩
+
+theorem concentrationSetFinite : MonopoleEquations.ConcentrationSetFinite := Fact.out
+instance instFactConcentrationSetFinite : Fact MonopoleEquations.ConcentrationSetFinite := ⟨concentrationSetFinite⟩
+
+theorem associatedSectionConverges : MonopoleEquations.AssociatedSectionConverges := Fact.out
+instance instFactAssociatedSectionConverges : Fact MonopoleEquations.AssociatedSectionConverges := ⟨associatedSectionConverges⟩
+
+theorem limitMeasureSingleAtom : MonopoleEquations.LimitMeasureSingleAtom := Fact.out
+instance instFactAtomicMeasure : Fact MonopoleEquations.LimitMeasureSingleAtom := ⟨limitMeasureSingleAtom⟩
+
+theorem energyLossQuantized : MonopoleEquations.EnergyLossQuantizedInBall := Fact.out
+instance instFactEnergyAtom : Fact MonopoleEquations.EnergyLossQuantizedInBall := ⟨energyLossQuantized⟩
+
+theorem localConfigurationJetInequalities : MonopoleEquations.LocalConfigurationJetInequalities := Fact.out
+instance instFactJetInequalityOfLocalConfiguration : Fact MonopoleEquations.LocalConfigurationJetInequalities := ⟨localConfigurationJetInequalities⟩
+
+theorem weightedSectionJetInequalities : MonopoleEquations.WeightedSectionJetInequalities := Fact.out
+instance instFactJetInequalityOfWeight : Fact MonopoleEquations.WeightedSectionJetInequalities := ⟨weightedSectionJetInequalities⟩
+
+theorem smallEnergyRegularity : MonopoleEquations.SmallEnergyRegularity := Fact.out
+instance instFactSmallEnergyRegularity : Fact MonopoleEquations.SmallEnergyRegularity := ⟨smallEnergyRegularity⟩
+
+theorem higherJetRegularity : MonopoleEquations.HigherJetRegularity := Fact.out
+instance instFactHigherJetRegularity : Fact MonopoleEquations.HigherJetRegularity := ⟨higherJetRegularity⟩
+
+theorem puncturedJetDensityBounded : MonopoleEquations.PuncturedJetDensityBounded := Fact.out
+instance instFactPuncturedJetDensityBounded : Fact MonopoleEquations.PuncturedJetDensityBounded := ⟨puncturedJetDensityBounded⟩
+
+theorem jetInequalitiesRestrictLocalLimit : MonopoleEquations.JetInequalitiesRestrictLocalLimit := Fact.out
+instance instFactJetInequalitiesRestrictLocalLimit : Fact MonopoleEquations.JetInequalitiesRestrictLocalLimit := ⟨jetInequalitiesRestrictLocalLimit⟩
+
+theorem annulusJetDecay : MonopoleEquations.AnnulusJetDecay := Fact.out
+instance instFactNeckDecay : Fact MonopoleEquations.AnnulusJetDecay := ⟨annulusJetDecay⟩
+
+theorem annulusCurvatureEnergyBoundByEndCurvature : MonopoleEquations.AnnulusCurvatureEnergyBoundByEndCurvature := Fact.out
+instance instFactCurvatureAtEnds : Fact MonopoleEquations.AnnulusCurvatureEnergyBoundByEndCurvature := ⟨annulusCurvatureEnergyBoundByEndCurvature⟩
+
+theorem boundedSectionEnergyEstimate : MonopoleEquations.BoundedSectionEnergyEstimate := Fact.out
+instance instFactMatterFieldEnergy : Fact MonopoleEquations.BoundedSectionEnergyEstimate := ⟨boundedSectionEnergyEstimate⟩
+
+theorem annulusBarrierBound : MonopoleEquations.AnnulusBarrierBound := Fact.out
+instance instFactAnnulusBarrier : Fact MonopoleEquations.AnnulusBarrierBound := ⟨annulusBarrierBound⟩
+
+theorem anticommutingSymbolRefinedBound : MonopoleEquations.AnticommutingSymbolRefinedBound := Fact.out
+instance instFactAnticommutingSymbolRefinedBound : Fact MonopoleEquations.AnticommutingSymbolRefinedBound := ⟨anticommutingSymbolRefinedBound⟩
+
+theorem annulusDecayEstimate : MonopoleEquations.AnnulusDecayEstimate := Fact.out
+instance instFactCutoffDecay : Fact MonopoleEquations.AnnulusDecayEstimate := ⟨annulusDecayEstimate⟩
+
+theorem concentrationSetLocallyFinite : MonopoleEquations.ConcentrationSetLocallyFinite := Fact.out
+instance instFactConcentrationSetLocallyFinite : Fact MonopoleEquations.ConcentrationSetLocallyFinite := ⟨concentrationSetLocallyFinite⟩
+
+theorem jetBoundedNearIsolatedPoint : MonopoleEquations.JetBoundedNearIsolatedPoint := Fact.out
+instance instFactJetBoundedNearIsolatedPoint : Fact MonopoleEquations.JetBoundedNearIsolatedPoint := ⟨jetBoundedNearIsolatedPoint⟩
+
+theorem jetNormSqLimitExists : MonopoleEquations.JetNormSqLimitExists := Fact.out
+instance instFactJetNormSqLimitExists : Fact MonopoleEquations.JetNormSqLimitExists := ⟨jetNormSqLimitExists⟩
+
+theorem higherJetInteriorBound : MonopoleEquations.HigherJetInteriorBound := Fact.out
+instance instFactHigherRegularityHasWeight : Fact MonopoleEquations.HigherJetInteriorBound := ⟨higherJetInteriorBound⟩
+
+theorem equivariantCovariantJetChainRule : MonopoleEquations.EquivariantCovariantJetChainRule := Fact.out
+instance instFactIteratedChainBound : Fact MonopoleEquations.EquivariantCovariantJetChainRule := ⟨equivariantCovariantJetChainRule⟩
+
+theorem sumCovariantDerivSqCurvatureHasWeight : MonopoleEquations.SumCovariantDerivSqCurvatureHasWeight := Fact.out
+instance instFactSumCovariantDerivSqCurvatureHasWeight : Fact MonopoleEquations.SumCovariantDerivSqCurvatureHasWeight := ⟨sumCovariantDerivSqCurvatureHasWeight⟩
+
+theorem firstOrderSystemSumCovariantDerivSqHasWeight : MonopoleEquations.FirstOrderSystemSumCovariantDerivSqHasWeight := Fact.out
+instance instFactFirstOrderSystemSumCovariantDerivSqHasWeight : Fact MonopoleEquations.FirstOrderSystemSumCovariantDerivSqHasWeight := ⟨firstOrderSystemSumCovariantDerivSqHasWeight⟩
+
+theorem shadowRaysGeometry : MonopoleEquations.ShadowRaysGeometry := Fact.out
+instance instFactShadowRaysGeometry : Fact MonopoleEquations.ShadowRaysGeometry := ⟨shadowRaysGeometry⟩
+
+theorem smoothExtensionAcrossShadowRays : MonopoleEquations.SmoothExtensionAcrossShadowRays := Fact.out
+instance instFactSmoothExtensionAcrossShadowRays : Fact MonopoleEquations.SmoothExtensionAcrossShadowRays := ⟨smoothExtensionAcrossShadowRays⟩
+
+theorem concentrationEnergyLowerBound : MonopoleEquations.ConcentrationEnergyLowerBound := Fact.out
+instance instFactConcentrationEnergyLowerBound : Fact MonopoleEquations.ConcentrationEnergyLowerBound := ⟨concentrationEnergyLowerBound⟩
+
+end MonopoleEquations.ConvergenceHypothesisInstances

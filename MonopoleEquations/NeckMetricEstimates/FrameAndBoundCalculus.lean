@@ -1,0 +1,54 @@
+import MonopoleEquations.NeckMetricEstimates.CurvatureLocalityAndInvariance
+import MonopoleEquations.NeckMetricEstimates.UniformDerivBoundsAlgebra
+import MonopoleEquations.NeckMetricEstimates.UniformDerivBoundsComposition
+import MonopoleEquations.NeckMetricEstimates.UniformDerivBoundsSpecialFunctions
+import MonopoleEquations.NeckMetricEstimates.InverseSqrtIsometry
+import MonopoleEquations.NeckMetricEstimates.InvertibleOperatorSmoothness
+import MonopoleEquations.NeckMetricEstimates.FrameBoundsOfUniformBounds
+import MonopoleEquations.NeckMetricEstimates.TwoJetPerturbationStability
+import MonopoleEquations.NeckMetricEstimates.ComplexSecondDerivCalculus
+import MonopoleEquations.NeckMetricEstimates.HolomorphicMapCalculus
+import MonopoleEquations.NeckMetricEstimates.MetricFrameConstruction
+import MonopoleEquations.NeckMetricEstimates.ConnectionCoeffCoordinateFormula
+import MonopoleEquations.NeckMetricEstimates.PotentialFrameConnectionForm
+import MonopoleEquations.NeckMetricEstimates.PotentialFrameComplexStructure
+import MonopoleEquations.NeckMetricEstimates.NearPotentialFrameBounds
+import MonopoleEquations.NeckMetricEstimates.SignReversingLineFamily
+import MonopoleEquations.NeckMetricEstimates.FrameChangeSign
+import MonopoleEquations.NeckMetricEstimates.MultiplicityCalculus
+import MonopoleEquations.NeckMetricEstimates.VolumeUpperBound
+import MonopoleEquations.NeckMetricEstimates.LIntegralProductFormulas
+import MonopoleEquations.NeckMetricEstimates.SincLogProfileProperties
+import MonopoleEquations.NeckMetricEstimates.NeckCoordinateCutoff
+import MonopoleEquations.NeckMetricEstimates.ParametricMonotoneInverse
+import MonopoleEquations.NeckMetricEstimates.NeckRescale
+
+namespace MonopoleEquations
+
+theorem uniformDerivBoundsClosedUnderAlgebra_holds : UniformDerivBoundsClosedUnderAlgebra := @Fact.out UniformDerivBoundsClosedUnderAlgebra inferInstance
+
+theorem uniformDerivBoundsClosedUnderComp_holds : UniformDerivBoundsClosedUnderComp := @Fact.out UniformDerivBoundsClosedUnderComp inferInstance
+
+theorem uniformDerivBoundsSpecialFunctions_holds : UniformDerivBoundsSpecialFunctions := @Fact.out UniformDerivBoundsSpecialFunctions inferInstance
+
+theorem inverseSqrtProperties_holds : InverseSqrtProperties := @Fact.out InverseSqrtProperties inferInstance
+
+theorem uniformBoundsInvLogDetInvSqrt : UniformBoundsInvLogDetInvSqrt := @Fact.out UniformBoundsInvLogDetInvSqrt inferInstance
+
+theorem frameBoundsOfUniformBounds_holds : FrameBoundsOfUniformBounds := @Fact.out FrameBoundsOfUniformBounds inferInstance
+
+theorem complexSecondDerivCalculus_holds : ComplexSecondDerivCalculus := @Fact.out ComplexSecondDerivCalculus inferInstance
+
+theorem holomorphicMapCalculus_holds : HolomorphicMapCalculus := @Fact.out HolomorphicMapCalculus inferInstance
+
+theorem frameOfMetricCalculus_holds : FrameOfMetricCalculus := @Fact.out FrameOfMetricCalculus inferInstance
+
+theorem potentialFrameParallelComplexStructure_holds : PotentialFrameParallelComplexStructure := @Fact.out PotentialFrameParallelComplexStructure inferInstance
+
+theorem nearPotentialFrameBounds : NearPotentialFrameBounds := @Fact.out NearPotentialFrameBounds inferInstance
+
+theorem frameChangeSignEqCoframeSign_holds : FrameChangeSignEqCoframeSign := @Fact.out FrameChangeSignEqCoframeSign inferInstance
+
+theorem multiplicityCalculus : MultiplicityCalculus := @Fact.out MultiplicityCalculus inferInstance
+
+end MonopoleEquations

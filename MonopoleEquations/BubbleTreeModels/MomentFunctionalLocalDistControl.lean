@@ -1,0 +1,17 @@
+import MonopoleEquations.BubbleTreeModels.MomentDistControlledDependence
+import MonopoleEquations.BubbleTreeModels.SampleFunctionalDistControl
+open scoped ContDiff Topology RealInnerProductSpace Manifold Quaternion
+open MeasureTheory Metric Filter Set
+noncomputable section
+namespace MonopoleEquations
+
+theorem momentFunctionalLocallyDistControlled [Fact ContinuousWeightDensityOnTree] [Fact SampleFunctionalsBounded] [Fact ExistsInvariantMeasuresAndCutoffs] [Fact SegmentParallelTransportProperties] [Fact SegmentTransportProperties]
+    [Fact MomentDistControlledDependence.WeightSupportLocallyUniformlyCompact] [Fact MomentDistControlledDependence.WeightLocallyDistControlled] [Fact MomentDistControlledDependence.MomentCoordinateLocallyDistBounded] [Fact MomentDistControlledDependence.SectionCoordsLocallyDistControlled] : MomentFunctionalLocallyDistControlled :=
+  MomentDistControlledDependence.momentFunctional_distControlled_of_hypotheses Fact.out Fact.out Fact.out Fact.out Fact.out Fact.out MomentDistControlledDependence.sampleFunctionalLocallyDistControlled Fact.out
+
+instance instFactMomentFunctionalLocallyDistControlled
+    [Fact ContinuousWeightDensityOnTree] [Fact SampleFunctionalsBounded] [Fact ExistsInvariantMeasuresAndCutoffs] [Fact SegmentParallelTransportProperties] [Fact SegmentTransportProperties]
+    [Fact MomentDistControlledDependence.WeightSupportLocallyUniformlyCompact] [Fact MomentDistControlledDependence.WeightLocallyDistControlled] [Fact MomentDistControlledDependence.MomentCoordinateLocallyDistBounded] [Fact MomentDistControlledDependence.SectionCoordsLocallyDistControlled] :
+    Fact MomentFunctionalLocallyDistControlled := ⟨momentFunctionalLocallyDistControlled⟩
+
+end MonopoleEquations

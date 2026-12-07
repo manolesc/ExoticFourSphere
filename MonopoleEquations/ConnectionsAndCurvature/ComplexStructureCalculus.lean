@@ -1,0 +1,5 @@
+import MonopoleEquations.ConnectionsAndCurvature.WedgeProductComplexForms
+import MonopoleEquations.ConnectionsAndCurvature.CovariantDerivativeCongr
+import MonopoleEquations.GaugeRepresentations.QuaternionicUnitaryRepresentation
+
+attribute [local simp] MonopoleEquations.QuaternionicRepresentation.twistedConnection

@@ -1,0 +1,3 @@
+import MonopoleEquations.ConnectionsAndCurvature.ComplexFrameIdentities
+
+attribute [local simp] MonopoleEquations.complexStructure

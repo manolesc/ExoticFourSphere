@@ -1,0 +1,19 @@
+import MonopoleEquations.GaugeRepresentations.TrifundamentalFactorSwapMatrix
+import MonopoleEquations.GaugeRepresentations.HalfUnitQuaternionMatrix
+import MonopoleEquations.GaugeRepresentations.FactorSwapThirdMoment
+import MonopoleEquations.GaugeRepresentations.TrifundamentalMomentSumOfSquares
+open scoped Quaternion RealInnerProductSpace
+noncomputable section
+namespace MonopoleEquations
+namespace TrifundamentalFactorSwap
+end TrifundamentalFactorSwap
+open TrifundamentalFactorSwap
+
+theorem trifundamentalSwapMomentMaps : TrifundamentalSwapMomentMaps := fun A => ⟨trifundamentalMomentFirst_swapFirstSecondFactor A, trifundamentalMomentSecond_swapFirstSecondFactor A, trifundamentalMomentThird_swapFirstSecondFactor A, normSqSum_swapFirstSecondFactor A⟩
+
+theorem trifundamentalMomentNormSqSum : TrifundamentalMomentNormSqSum := sum_matrixEntriesSqSum_moments_eq_three_mul_sq
+
+instance instFactTrifundamentalSwapMomentMaps : Fact TrifundamentalSwapMomentMaps := ⟨trifundamentalSwapMomentMaps⟩
+instance instFactTrifundamentalMomentNormSqSum : Fact TrifundamentalMomentNormSqSum := ⟨trifundamentalMomentNormSqSum⟩
+
+end MonopoleEquations

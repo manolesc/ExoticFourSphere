@@ -1,0 +1,7 @@
+import MonopoleEquations.ConnectionsAndCurvature.ComplexFrameBasics
+import MonopoleEquations.ConnectionsAndCurvature.ComplexCoordinateComponents
+import MonopoleEquations.ConnectionsAndCurvature.FrameStructureCoefficients
+import MonopoleEquations.ConnectionsAndCurvature.CovariantDerivativeApply
+import MonopoleEquations.ConnectionsAndCurvature.MetricConnectionSmoothness
+
+attribute [local simp] MonopoleEquations.extDerivOneForm
